@@ -1,0 +1,174 @@
+.page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 160px 24px 100px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.eyebrow {
+  display: block;
+  font-family: "Inter", sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgb(122, 58, 20);
+  margin-bottom: 16px;
+}
+
+.title {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 2.8rem;
+  color: rgb(30, 27, 24);
+}
+
+.categoryNav {
+
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  background: rgb(250, 246, 240);
+  padding: 18px 12px;
+  margin-bottom: 60px;
+  border-bottom: 1px solid rgba(30, 27, 24, 0.1);
+}
+
+.navLink {
+  font-family: "Inter", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgb(110, 100, 92);
+  text-decoration: none;
+  padding-bottom: 4px;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.navLink:hover {
+  color: rgb(30, 27, 24);
+}
+
+.navLinkActive {
+  color: rgb(122, 58, 20);
+  border-bottom-color: rgb(122, 58, 20);
+}
+
+.section {
+  margin-bottom: 64px;
+  scroll-margin-top: 90px; 
+}
+
+.sectionTitle {
+  font-family: "Inter", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgb(122, 58, 20);
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.item {
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(30, 27, 24, 0.08);
+}
+.desc{
+  justify-content: space-between;
+  display: flex;
+}
+.ARButton {
+  background: none;
+  border: 1px solid rgb(122, 58, 20);
+  color: rgb(122, 58, 20);
+  padding: 5px 10px;
+  font-family: "Inter", sans-serif;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.ARButton:hover {
+  background-color: rgb(122, 58, 20);
+  color: white;
+}
+
+.lastItem {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.itemHeader {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.itemName {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: 1.12rem;
+  color: rgb(30, 27, 24);
+  white-space: nowrap;
+}
+
+.dots {
+  flex: 1;
+  border-bottom: 1px dotted rgba(30, 27, 24, 0.3);
+  height: 0;
+  transform: translateY(-4px);
+}
+
+.price {
+  font-family: "Inter", sans-serif;
+  font-size: 0.88rem;
+  color: rgb(122, 58, 20);
+  white-space: nowrap;
+}
+
+.desc {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+  font-size: 0.83rem;
+  color: rgb(110, 100, 92);
+  margin-top: 6px;
+}
+.arViewer {
+  width: 100%;
+  height: 300px;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .title {
+    font-size: 2.1rem;
+  }
+  .categoryNav {
+    gap: 18px;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding: 16px 20px;
+  }
+  .navLink {
+    flex-shrink: 0;
+  }
+  .itemName {
+    font-size: 1rem;
+  }
+}

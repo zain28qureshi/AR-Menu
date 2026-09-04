@@ -1,0 +1,69 @@
+.philosophy {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 120px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.eyebrow {
+  font-family: "Inter", sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgb(122, 58, 20);
+  margin-bottom: 24px;
+}
+
+.heading {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 2.2rem;
+  color: rgb(30, 27, 24);
+  line-height: 1.3;
+  margin-bottom: 28px;
+}
+
+.text {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.9;
+  color: rgb(60, 55, 50);
+}
+
+.divider {
+  width: 40px;
+  height: 1px;
+  background: rgb(122, 58, 20);
+  margin-top: 44px;
+}
+.button {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 12px 36px;
+  border: 1px solid rgb(128, 58, 20);
+  color: rgb(255, 255, 254);
+  font-family: "Inter", sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  background: brown;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+.button:hover {
+  background: rgb(30, 27, 24);
+  color: rgb(250, 246, 240);
+}
+@media (max-width: 600px) {
+  .philosophy {
+    padding: 80px 24px;
+  }
+  .heading {
+    font-size: 1.7rem;
+  }
+}

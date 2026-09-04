@@ -1,0 +1,122 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-image: url("../../../assets/dinning.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(27, 22, 16, 0.35) 0%,
+    rgba(20, 16, 12, 0.15) 40%,
+    rgba(20, 16, 12, 0.55) 100%
+  );
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 0 24px;
+  max-width: 640px;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: "Inter", sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgb(250, 246, 240);
+  opacity: 0.85;
+  margin-bottom: 22px;
+}
+
+.title {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 4.5rem;
+  color: rgb(250, 246, 240);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  font-family: "Inter", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: rgb(250, 246, 240);
+  opacity: 0.9;
+  margin-bottom: 40px;
+}
+
+.cta {
+  background: transparent;
+  border: 1px solid rgb(250, 246, 240);
+  color: rgb(250, 246, 240);
+  padding: 16px 42px;
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.cta:hover {
+  background: rgb(250, 246, 240);
+  color: rgb(20, 16, 12);
+}
+
+.scrollHint {
+  position: absolute;
+  bottom: 36px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgb(250, 246, 240);
+  opacity: 0.75;
+}
+
+.scrollHint span {
+  width: 1px;
+  height: 36px;
+  background: rgb(250, 246, 240);
+  opacity: 0.6;
+  animation: scrollPulse 1.8s ease-in-out infinite;
+}
+
+@keyframes scrollPulse {
+  0%, 100% { transform: scaleY(1); opacity: 0.6; }
+  50% { transform: scaleY(0.5); opacity: 0.2; }
+}
+
+@media (max-width: 700px) {
+  .title {
+    font-size: 2.8rem;
+  }
+  .subtitle {
+    font-size: 0.95rem;
+  }
+  .eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 2px;
+  }
+}

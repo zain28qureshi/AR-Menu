@@ -1,0 +1,53 @@
+.cta {
+  text-align: center;
+  padding: 110px 24px;
+  background: rgb(30, 27, 24);
+}
+
+.eyebrow {
+  display: block;
+  font-family: "Inter", sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgb(200, 150, 100);
+  margin-bottom: 18px;
+}
+
+.heading {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 2.6rem;
+  color: rgb(250, 246, 240);
+  margin-bottom: 20px;
+}
+
+.text {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-size: 1rem;
+  color: rgb(230, 224, 216);
+  opacity: 0.85;
+  max-width: 480px;
+  margin: 0 auto 40px;
+  line-height: 1.7;
+}
+
+.button {
+  display: inline-block;
+  padding: 16px 44px;
+  border: 1px solid rgb(250, 246, 240);
+  color: rgb(250, 246, 240);
+  font-family: "Inter", sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.button:hover {
+  background: rgb(250, 246, 240);
+  color: rgb(30, 27, 24);
+}

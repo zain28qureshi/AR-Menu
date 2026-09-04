@@ -1,0 +1,139 @@
+.footer {
+  background: rgb(30, 27, 24);
+  padding: 90px 60px 0;
+  border-top: 1px solid rgba(250, 246, 240, 0.12);
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 60px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.name {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: 1.7rem;
+  color: rgb(250, 246, 240);
+}
+
+.tagline {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-size: 0.88rem;
+  line-height: 1.75;
+  color: rgb(200, 192, 184);
+  max-width: 280px;
+}
+
+.column h4 {
+  font-family: "Inter", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgb(200, 150, 100);
+  margin-bottom: 24px;
+}
+
+.column ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 0;
+}
+
+.column a {
+  font-family: "Inter", sans-serif;
+  font-size: 0.88rem;
+  color: rgb(220, 214, 206);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.column a:hover {
+  color: rgb(250, 246, 240);
+}
+
+.plainList li {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-size: 0.88rem;
+  color: rgb(200, 192, 184);
+  line-height: 1.5;
+}
+
+.divider {
+  height: 1px;
+  background: rgba(250, 246, 240, 0.12);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 26px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.bottom p {
+  font-family: "Inter", sans-serif;
+  font-size: 0.78rem;
+  color: rgb(160, 152, 144);
+}
+
+.legal {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.78rem;
+}
+
+.legal a {
+  font-family: "Inter", sans-serif;
+  color: rgb(160, 152, 144);
+  text-decoration: none;
+}
+
+.legal a:hover {
+  color: rgb(250, 246, 240);
+}
+
+.legal span {
+  color: rgb(100, 92, 84);
+}
+
+@media (max-width: 900px) {
+  .top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 60px 24px 0;
+  }
+  .top {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
