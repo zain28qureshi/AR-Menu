@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import styles from "./menu.module.css";
+import Dish3DModal from "../../components/dish3d/dishmodal";
 
 const categories = [
   {
@@ -161,35 +162,35 @@ const categories = [
         desc: "Crème fraîche, vanilla",
         price: 14,
         modelGlb: "/models/test-cube.glb",
-        modelUsdz: "/models/kebab.usdz",
+        modelUsdz: "/models/test-cube.usdz",
       },
       {
         name: "Dark Chocolate Fondant",
         desc: "Salted caramel, pistachio",
         price: 15,
-        modelGlb: "/models/kebab.glb",
-        modelUsdz: "/models/kebab.usdz",
+        modelGlb: "/models/test-cube.glb",
+        modelUsdz: "/models/test-cube.usdz",
       },
       {
         name: "Crème Brûlée",
         desc: "Madagascar vanilla bean",
         price: 13,
-        modelGlb: "/models/kebab.glb",
-        modelUsdz: "/models/kebab.usdz",
+        modelGlb: "/models/test-cube.glb",
+        modelUsdz: "/models/test-cube.usdz",
       },
       {
         name: "Lemon Tart",
         desc: "Meringue, raspberry coulis",
         price: 13,
-        modelGlb: "/models/kebab.glb",
-        modelUsdz: "/models/kebab.usdz",
+        modelGlb: "/models/test-cube.glb",
+        modelUsdz: "/models/test-cube.usdz",
       },
       {
         name: "Cheese Selection",
         desc: "Seasonal accompaniments",
         price: 18,
-        modelGlb: "/models/kebab.glb",
-        modelUsdz: "/models/kebab.usdz",
+        modelGlb: "/models/test-cube.glb",
+        modelUsdz: "/models/test-cube.usdz",
       },
     ],
   },
@@ -201,36 +202,36 @@ const categories = [
         name: "House Red",
         desc: "Glass / Bottle",
         price: "12 / 48",
-        modelGlb: "/models/kebab.glb",
-        modelUsdz: "/models/kebab.usdz",
+        modelGlb: "/models/test-cube.glb",
+        modelUsdz: "/models/test-cube.usdz",
       },
       {
         name: "House White",
         desc: "Glass / Bottle",
         price: "12 / 48",
-        modelGlb: "/models/kebab.glb",
-        modelUsdz: "/models/kebab.usdz",
+        modelGlb: "/models/test-cube.glb",
+        modelUsdz: "/models/test-cube.usdz",
       },
       {
         name: "Champagne",
         desc: "By the glass",
         price: 22,
-        modelGlb: "/models/kebab.glb",
-        modelUsdz: "/models/kebab.usdz",
+        modelGlb: "/models/test-cube.glb",
+        modelUsdz: "/models/test-cube.usdz",
       },
       {
         name: "Espresso",
         desc: "",
         price: 5,
-        modelGlb: "/models/kebab.glb",
-        modelUsdz: "/models/kebab.usdz",
+        modelGlb: "/models/test-cube.glb",
+        modelUsdz: "/models/test-cube.usdz",
       },
       {
         name: "Herbal Tea Selection",
         desc: "",
         price: 6,
-        modelGlb: "/models/kebab.glb",
-        modelUsdz: "/models/kebab.usdz",
+        modelGlb: "/models/test-cube.glb",
+        modelUsdz: "/models/test-cube.usdz",
       },
     ],
   },
@@ -238,6 +239,7 @@ const categories = [
 
 const Menu = () => {
   const [activeId, setActiveId] = useState(categories[0].id);
+  const [active3DItem, setActive3DItem] = useState(null);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -294,18 +296,12 @@ const Menu = () => {
                   {item.desc && <p className={styles.desc}>{item.desc}</p>}
 
                   {item.modelGlb && (
-                    <model-viewer
-                      src={item.modelGlb}
-                      ios-src={item.modelUsdz}
-                      ar
-                      ar-modes="webxr scene-viewer quick-look"
-                      camera-controls
-                      class={styles.arViewer}
+                    <button
+                      className={styles.ARButton}
+                      onClick={() => setActive3DItem(item)}
                     >
-                      <button slot="ar-button" className={styles.ARButton}>
-                        View in AR
-                      </button>
-                    </model-viewer>
+                      View in 3D/AR
+                    </button>
                   )}
                 </li>
               ))}
@@ -313,6 +309,8 @@ const Menu = () => {
           </div>
         ))}
       </div>
+
+      <Dish3DModal item={active3DItem} onClose={() => setActive3DItem(null)} />
     </>
   );
 };
