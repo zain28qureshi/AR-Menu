@@ -1,9 +1,9 @@
 .page {
-  width: 100%;              /* added: stops the flex parent shrinking it */
+  width: 100%;              
   max-width: 1100px;
   margin: 0 auto;
   padding: 160px 24px 140px;
-  box-sizing: border-box;   /* added: keeps padding inside the 100% */
+  box-sizing: border-box;   
 }
 
 .header {
